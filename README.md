@@ -55,7 +55,7 @@ Add your screenshots to a `screenshots/` folder and link them here:
 
 | Dash borad | Monthly view | Yearly view | final page |Mobile (360px) | 
 |---|---|---|
-| ![Dashboard](screenshots/dashboard.png)| ![Monthly](screenshots/monthly.png) | ![Yearly](screenshots/yearly.png) | ![Mobile](screenshots/mobile.png) | ![final page](screenshots/finalpage.png)
+| ![Dashboard](dashboard.png)| ![Monthly](monthly.png) | ![Yearly](yearly.png) | ![Mobile](mobile.png) | ![final page](finalpage.png)
 
 ## What I learned
 - Building responsive layouts with CSS Grid and media queries
