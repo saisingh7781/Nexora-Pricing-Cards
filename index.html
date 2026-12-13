@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexora plans for a smarter, more productive workspace.">
+  <title>Nexora — Simple plans. Serious productivity.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="aurora aurora-one" aria-hidden="true"></div>
+  <div class="aurora aurora-two" aria-hidden="true"></div>
+  <div class="aurora aurora-three" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Nexora home">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>NEXORA</span>
+    </a>
+    <a class="header-link" href="#plans">Explore plans <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="pricing">
+      <div class="eyebrow"><span class="status-dot"></span> Pricing that scales with you</div>
+      <h1>Make room for <span id="scramble" data-text="great work.">great work.</span></h1>
+      <p class="hero-copy">A calmer workspace for ambitious ideas. Choose the plan that fits your pace today, and where you're headed tomorrow.</p>
+
+      <div class="billing-area">
+        <div class="billing-switch" id="billing-switch" data-period="monthly" role="group" aria-label="Choose billing period">
+          <span class="switch-thumb" aria-hidden="true"></span>
+          <button class="billing-button active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+          <button class="billing-button" id="yearly" type="button" aria-pressed="false">
+            Yearly <span class="save-pill">Save 20%</span>
+          </button>
+        </div>
+        <p class="billing-note" id="billing-note" aria-live="polite">Flexible monthly billing. No long-term commitment.</p>
+      </div>
+    </section>
+
+    <section class="pricing-grid" id="plans" aria-label="Nexora subscription plans">
+      <article class="price-card starter" style="--i:0">
+        <div class="card-top">
+          <div class="plan-icon starter-icon" aria-hidden="true">✳</div>
+          <p class="plan-kicker">A good place to start</p>
+          <h2>Starter</h2>
+          <p class="plan-description">For curious minds building better habits.</p>
+        </div>
+        <div class="price-wrap">
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="0" data-yearly="0">0</span></div>
+          <p class="price-unit">Always free</p>
+        </div>
+        <a class="plan-cta secondary-cta" href="mailto:hello@nexora.example?subject=Nexora%20Starter">Get started <span>→</span></a>
+        <div class="feature-divider"></div>
+        <p class="feature-heading">What's included</p>
+        <ul class="features">
+          <li><span>✓</span> 3 active projects</li>
+          <li><span>✓</span> Personal workspace</li>
+          <li><span>✓</span> Basic task management</li>
+          <li><span>✓</span> Community support</li>
+          <li><span>✓</span> Weekly activity summary</li>
+        </ul>
+      </article>
+
+      <article class="price-card popular" style="--i:1">
+        <div class="ribbon">✦ Most popular</div>
+        <div class="card-top">
+          <div class="plan-icon pro-icon" aria-hidden="true">✦</div>
+          <p class="plan-kicker">Your next level</p>
+          <h2>Professional</h2>
+          <p class="plan-description">For independent creators who mean business.</p>
+        </div>
+        <div class="price-wrap">
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span></div>
+          <p class="price-unit">per month</p>
+          <span class="saving-label" hidden>Equivalent to ₹399/month · billed yearly</span>
+        </div>
+        <a class="plan-cta primary-cta" href="mailto:hello@nexora.example?subject=Nexora%20Professional">Choose Professional <span>→</span></a>
+        <div class="feature-divider"></div>
+        <p class="feature-heading">Everything in Starter, plus</p>
+        <ul class="features">
+          <li><span>✓</span> Unlimited projects</li>
+          <li><span>✓</span> AI productivity assistant</li>
+          <li><span>✓</span> Advanced insights &amp; analytics</li>
+          <li><span>✓</span> Priority support</li>
+          <li><span>✓</span> Cloud synchronization</li>
+        </ul>
+      </article>
+
+      <article class="price-card enterprise" style="--i:2">
+        <div class="ribbon value-ribbon">✧ Best value</div>
+        <div class="card-top">
+          <div class="plan-icon team-icon" aria-hidden="true">⬡</div>
+          <p class="plan-kicker">Built for bigger things</p>
+          <h2>Enterprise</h2>
+          <p class="plan-description">For teams turning bold plans into progress.</p>
+        </div>
+        <div class="price-wrap">
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span></div>
+          <p class="price-unit">per month</p>
+          <span class="saving-label" hidden>Equivalent to ₹799/month · billed yearly</span>
+        </div>
+        <a class="plan-cta secondary-cta" href="mailto:hello@nexora.example?subject=Nexora%20Enterprise">Talk to our team <span>→</span></a>
+        <div class="feature-divider"></div>
+        <p class="feature-heading">Everything in Professional, plus</p>
+        <ul class="features">
+          <li><span>✓</span> Shared team workspaces</li>
+          <li><span>✓</span> Roles &amp; admin controls</li>
+          <li><span>✓</span> Advanced security settings</li>
+          <li><span>✓</span> Team performance reports</li>
+          <li><span>✓</span> Dedicated assistance</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="stats" aria-label="Nexora in numbers">
+      <div class="stat"><strong data-count="12000" data-suffix="+">0</strong><span>teams onboarded</span></div>
+      <div class="stat"><strong data-count="99.9" data-decimals="1" data-suffix="%">0</strong><span>uptime, last 12 months</span></div>
+      <div class="stat"><strong data-count="4.9" data-decimals="1" data-suffix="/5">0</strong><span>average user rating</span></div>
+      <div class="stat"><strong data-count="38" data-suffix="M">0</strong><span>tasks completed</span></div>
+    </section>
+
+    <section class="trust-row" aria-label="Plan information">
+      <div><span class="trust-icon">◇</span><span>Simple, transparent pricing</span></div>
+      <div><span class="trust-icon">↻</span><span>Change plans anytime</span></div>
+      <div><span class="trust-icon">⌁</span><span>Made for focused work</span></div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 NEXORA. A concept project built for learning.</p>
+      <p>Thoughtfully designed. Ready for what’s next.</p>
+    </footer>
+  </main>
+</body>
+</html>
